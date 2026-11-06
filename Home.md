@@ -88,8 +88,8 @@ dotnet run -c Release -- 6  # comparativa de rendimiento (mejor en Release)
 
 ## 🧾 Cómo citar estos apuntes
 
-> Díaz, J. (2026). *Colecciones de objetos en C#: apuntes de clase* [Wiki de GitHub]. GitHub. https://github.com/chaotzu/colecciones-csharp/wiki
+> Díaz, J. (2026). *Colecciones de objetos en C#: apuntes de clase* [Wiki de GitHub]. GitHub. https://github.com/chaotzu/coleccionesObjetos/wiki
 
 ## 🤝 Contribuir
 
-¿Encontraste una errata o quieres añadir un ejemplo? Abre un *issue* o un *pull request* en el [repositorio](https://github.com/chaotzu/colecciones-csharp).
+¿Encontraste una errata o quieres añadir un ejemplo? Abre un *issue* o un *pull request* en el [repositorio](https://github.com/chaotzu/coleccionesObjetos).
